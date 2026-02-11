@@ -43,4 +43,12 @@ public class StudentService {
 	public void deleteStudent(int id) {
 		studentRepositry.deleteById(id);
 	}
+	
+	public Student findByEmail(String email) {
+		return studentRepositry.findByEmail(email);
+	}
+	
+	public List<Student> getByName(String name) {
+		return studentRepositry.findByName(name);
+	}
 }

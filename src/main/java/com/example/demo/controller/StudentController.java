@@ -50,5 +50,15 @@ public class StudentController {
 		studentService.deleteStudent(id);
 		return "Student is deleted";
 	}
+	
+	@GetMapping("/getemail/{email}")
+	public Student getByEmail(@PathVariable String email) {
+		return studentService.findByEmail(email);
+	}
+	
+	@GetMapping("/getName/{name}")
+	public List<Student> getByName(@PathVariable String name) {
+		return studentService.getByName(name);
+	}
 
 }
